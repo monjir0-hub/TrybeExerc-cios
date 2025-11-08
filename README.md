@@ -1,2 +1,2 @@
-# TrybeExerc-cios
+# TrybeExercicios
 .
